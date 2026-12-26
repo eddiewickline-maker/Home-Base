@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Home base</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#000000">
+<meta name="robots" content="noindex">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<style>
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;background:#000;color:#fff;font:17px/1.5 system-ui,sans-serif;text-align:center;padding:24px;box-sizing:border-box}
+img{width:96px}p{margin:0;max-width:32ch;color:#c8c8c8}
+a{background:#fff;color:#000;text-decoration:none;font-weight:600;padding:13px 26px;border-radius:10px}
+</style></head><body>
+<img src="icon-192.png" alt="">
+<a id="go" href="https://claude.ai/artifact/Uu9rYEYcJCTnfeJbVWHz3V">Open Home base</a>
+<p id="tip">To add this to your app drawer, open Chrome's three-dot menu, tap Add to Home screen, then Install.</p>
+<script>
+// Installed: go straight to Home base. In a normal browser tab: stay here so it can be installed.
+if (matchMedia('(display-mode: standalone)').matches) {
+  document.getElementById('tip').remove();
+  location.replace(document.getElementById('go').href);
+}
+</script>
+</body></html>
